@@ -46,14 +46,12 @@
 
 ### 🛠️ Core Projects
 - 🔐 **Auth Microservice** — centralized authentication service (JWT + OAuth) reused across multiple apps.
-- 📚 **KnowledgeStore** — book rental platform with payment integration and cookie-based sessions.
 - 🗂️ **ResourceHub** — resource management platform with modular authentication.
 - 🧱 **Express Boilerplate** —  template with linting, Docker, GitHub Actions, and structured error handling.
 
 </td><td valign="top" width="50%">
 
 ### 🧠 Currently Learning
-- 📈 **Advanced Logging & Monitoring** with Winston and Morgan
 - 🧭 Improving **storytelling & communication** for technical interviews
 
 </td></tr></table>
@@ -67,12 +65,6 @@ Node.js · Express · MongoDB · AWS SNS/SQS/Lambda · Docker
 - Centralized auth service with email/password + Google OAuth  
 - JWT (RS256) with secure cookies and rate limiting  
 - Async notifications using SNS → SQS → Lambda
-
-### 📚 [Knowledge Store](https://github.com/lakshay2425/KnowledgeStore)  
-Node.js · Express · MongoDB · Docker · React  
-- Book rental platform with Google OAuth and cookie-based sessions  
-- Aggregation pipelines for optimized queries  
-- Deployed using Docker
 
 ### 🗂️ [ResourceHub](https://github.com/lakshay2425/resourceManager-frontend)  
 Full-stack Resource Management Platform integrated with Auth microservice.
@@ -88,11 +80,11 @@ Full-stack Resource Management Platform integrated with Auth microservice.
 I simplify complex backend concepts for beginners and practitioners.  
 
 **Recent Articles:**
-- 🔐 [SSL Certificates — How HTTPS Works](https://newsletter.lakshaymahajan.com/)  
+- 🔐 [SSL Certificates — How HTTPS Works]  
 - 💳 UPI Payment Flow Explained  
 - 🔑 Google OAuth Deep Dive
 
-📰 [Read My Newsletter](https://newsletter.lakshaymahajan.com/)
+📰 [Read My Newsletter](https://newsletter.lakshaymahajan.com)
 
 ---
 

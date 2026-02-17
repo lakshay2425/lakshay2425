@@ -51,8 +51,10 @@
 </td><td valign="top" width="50%">
 
 ### 🧠 Currently Learning
+- System Design 
+- Backend from first principles
+- Logging & Monitoring
 - 🧭 Improving **storytelling & communication** for technical interviews
-
 </td></tr></table>
 
 ---

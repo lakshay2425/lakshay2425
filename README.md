@@ -6,14 +6,13 @@
   <a href="https://www.linkedin.com/in/lakshaymahajan25"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white"></a>
   <a href="https://x.com/lakshay2224"><img src="https://img.shields.io/badge/-@lakshay2224-1ca0f1?style=flat-square&logo=twitter&logoColor=white"></a>
   <a href="https://lakshaymahajan.com/"><img src="https://img.shields.io/badge/-Portfolio-FF5722?style=flat-square&logo=web&logoColor=white"></a>
-  <a href="https://newsletter.lakshaymahajan.com/"><img src="https://img.shields.io/badge/-Newsletter-FF6B35?style=flat-square&logo=mail-dot-ru&logoColor=white"></a>
 </p>
 
 ---
 
 > 👨‍💻 **Backend Engineer** focused on building reusable and systems with **Node.js**, **Express**, **MongoDB**, and **AWS SNS/SQS/Lambda**.  
 > 🧠 Passionate about authentication, architecture, and clean deployments.  
-> ✍️ I also break down backend concepts (SSL, UPI, OAuth) in plain language through my [newsletter](https://newsletter.lakshaymahajan.com/).
+> ✍️ I also break down backend concepts (SSL, UPI, OAuth) in plain language through my [blogs](https://lakshaymahajan.com).
 
 ---
 
@@ -84,7 +83,7 @@ I simplify complex backend concepts for beginners and practitioners.
 - 💳 UPI Payment Flow Explained  
 - 🔑 Google OAuth Deep Dive
 
-📰 [Read My Newsletter](https://newsletter.lakshaymahajan.com)
+📰 [Read My Blogs](https://lakshaymahajan.com)
 
 ---
 
@@ -109,8 +108,6 @@ I’m actively looking for **Backend Developer roles** and open to collaborating
 - 🌐 [Portfolio](https://lakshaymahajan.com/)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/lakshaymahajan25)  
 - 🐦 [Twitter](https://x.com/lakshay2224)  
-- 📰 [Newsletter](https://newsletter.lakshaymahajan.com/)
-
 ---
 
 <div align="center">

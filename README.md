@@ -196,7 +196,7 @@ I write about backend engineering concepts and lessons from building real system
 - 🔑 **Access & Refresh Tokens**
 - 💳 **Payment Architecture**
 
-📰 **[Read my technical writing →](https://lakshaymahajan.com)**
+📰 **[Read my technical writing →](https://lakshaymahajan.com/blog)**
 
 ---
 
@@ -204,7 +204,6 @@ I write about backend engineering concepts and lessons from building real system
 
 <div align="center">
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=lakshay2425&theme=dark&hide_border=true&stroke=3FB950&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" alt="GitHub Streak" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshay2425&layout=compact&theme=dark&hide_border=true&title_color=3FB950&text_color=ffffff&icon_color=3FB950" alt="Top Languages" />
 </div>
 
 <div align="center">

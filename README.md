@@ -93,10 +93,9 @@ I also document what I learn while building these systems through technical writ
 
 - System Design
 - Distributed systems fundamentals
-- Database internals & transactions
+- Database connection pooling
 - Concurrency & synchronization
-- Observability & production debugging
-- Backend architecture from first principles
+- Logging
 
 </td>
 </tr>

@@ -38,15 +38,14 @@ I also document what I learn while building these systems through technical writ
 
 **Contract Backend Engineer — Wayland Solutions** · Sep 2026 – Oct 2026
 Live Bhoomi, a real estate marketplace platform.
-- Designed the schema for a multi-variant property platform
-- Built APIs for property listing and advertisement approval workflows
-- Implemented role-based access control and email OTP verification
+- Designed the schema for a multi-variant property platform, normalizing property variant and listing-intent applicability.
+- Designed and implemented APIs for property listing and advertisement approvals, enabling admins to review and approve or reject submissions.
+- Implemented role-based access control for administrative actions and email OTP verification before account creation.
 
 **Backend Engineer — InternWare (Internship Cell)** · Oct 2024 – May 2026
-Event registration and payments platform.
-- Handled 800+ paid registrations per event across online and offline channels
-- Found and fixed a payment vulnerability (amount tampering, registration without payment) with server-side pricing and verified webhooks
-- Built reservation-based registration with TTL, a multi-session cart system, coupon management, and a permission-based admin dashboard
+- Engineered event registration system handling 800+ paid registrations per event across online website registrations and offline registrations recorded by the team through an admin panel.
+-  Identified and fixed a [payment vulnerability](https://inapp.app/lakshay2425/payment-incident) that allowed amount tampering and registration without payment, by computing prices server-side and registering users through verified payment webhooks.
+- Built reservation-based registration with TTL, a multi-session [cart system](https://demo.leadershiptalk3.lakshaymahajan.com), [coupon management](https://inapp.app/lakshay2425/coupon-system), and a permission-based admin dashboard
 
 ---
 

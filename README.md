@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Backend Engineer** focused on building reliable and production-oriented systems with **Node.js, TypeScript, PostgreSQL, MongoDB, Redis, and Docker**.
+I'm a **Backend Engineer** focused on building reliable and production-oriented systems with **Node.js, TypeScript, PostgreSQL, MongoDB, and Docker**.
 
 I enjoy going beyond CRUD to understand and solve problems around:
 
@@ -34,72 +34,19 @@ I also document what I learn while building these systems through technical writ
 🌐 **[Portfolio](https://lakshaymahajan.com)**
 
 ---
+## 💼 Experience
 
-## 🧰 Tech Stack
+**Contract Backend Engineer — Wayland Solutions** · Sep 2026 – Oct 2026
+Live Bhoomi, a real estate marketplace platform.
+- Designed the schema for a multi-variant property platform
+- Built APIs for property listing and advertisement approval workflows
+- Implemented role-based access control and email OTP verification
 
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Authentication & APIs
-
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Cloud & DevOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
-
----
-
-## 🚀 What I Build
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### ⚙️ Backend Systems
-
-- Transaction-safe APIs
-- Authentication services
-- Payment & webhook systems
-- Concurrent request handling
-- Idempotent operations
-- Event-driven workflows
-- RESTful APIs
-- Production deployments
-
-</td>
-
-<td valign="top" width="50%">
-
-### 🧠 Currently Exploring
-
-- System Design
-- Distributed systems fundamentals
-- Database connection pooling
-- Concurrency & synchronization
-- Logging
-
-</td>
-</tr>
-</table>
+**Backend Engineer — InternWare (Internship Cell)** · Oct 2024 – May 2026
+Event registration and payments platform.
+- Handled 800+ paid registrations per event across online and offline channels
+- Found and fixed a payment vulnerability (amount tampering, registration without payment) with server-side pricing and verified webhooks
+- Built reservation-based registration with TTL, a multi-session cart system, coupon management, and a permission-based admin dashboard
 
 ---
 
@@ -192,23 +139,41 @@ I write about backend engineering concepts and lessons from building real system
 
 ### Recent Writing
 
-- 🔐 **OAuth 2.0**
-- 🔑 **Access & Refresh Tokens**
-- 💳 **Payment Architecture**
+- [🔐 **OAuth 2.0**](https://www.lakshaymahajan.com/blog/how-google-auth-works) 
+- [🔑 **Access & Refresh Tokens**](https://www.lakshaymahajan.com/blog/access-and-refresh-token-guide)
+- [💳 **Payment Architecture**](https://www.lakshaymahajan.com/blog/payment-architecture-evolution)
 
 📰 **[Read my technical writing →](https://lakshaymahajan.com/blog)**
 
 ---
 
-## 📊 GitHub Analytics
+## 🧰 Tech Stack
 
-<div align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=lakshay2425&theme=dark&hide_border=true&stroke=3FB950&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" alt="GitHub Streak" />
-</div>
+### Backend
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshay2425&bg_color=0d1117&color=3fb950&line=3fb950&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
-</div>
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Authentication & APIs
+
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=auth0&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Cloud & DevOps
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -224,7 +189,5 @@ I'm actively looking for **Backend Engineer / Backend Developer opportunities** 
 ---
 
 <div align="center">
-
 ### ⭐ *"Building reliable backends, one system at a time."* ⭐
-
 </div>

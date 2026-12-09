@@ -53,7 +53,7 @@ Live Bhoomi, a real estate marketplace platform.
 
 ### ⚡ [Vaultex — Transaction-Safe Full-Stack Application](https://www.lakshaymahajan.com/projects/vaultex)
 
-**Node.js · Express · PostgreSQL · TypeScript · Docker**
+**Node.js · Express · MongoDB · JavaScript · Docker**
 
 A full-stack transaction application focused on **concurrency, idempotency, and transactional integrity**.
 
